@@ -1,0 +1,15 @@
+item.manualorgans.chronograph.name=Хронограф организма
+item.manualorgans.scanner.name=Сканер организма
+item.manualorgans.heart.name=Сердце
+item.manualorgans.lungs.name=Лёгкие
+item.manualorgans.brain.name=Мозг
+item.manualorgans.stomach.name=Желудок
+item.manualorgans.liver.name=Печень
+item.manualorgans.kidneys.name=Почки
+item.manualorgans.intestine.name=Кишечник
+item.manualorgans.eyes.name=Глаза
+item.manualorgans.pancreas.name=Поджелудочная железа
+item.manualorgans.bladder.name=Мочевой пузырь
+manualorgans.new_organ=НОВЫЙ ОРГАН
+manualorgans.activated=%s АКТИВИРОВАН
+manualorgans.instruction=Нажмите ПКМ, чтобы открыть мини-игру управления.

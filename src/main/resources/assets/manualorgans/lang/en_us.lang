@@ -1,0 +1,15 @@
+item.manualorgans.chronograph.name=Organism Chronograph
+item.manualorgans.scanner.name=Organism Scanner
+item.manualorgans.heart.name=Heart
+item.manualorgans.lungs.name=Lungs
+item.manualorgans.brain.name=Brain
+item.manualorgans.stomach.name=Stomach
+item.manualorgans.liver.name=Liver
+item.manualorgans.kidneys.name=Kidneys
+item.manualorgans.intestine.name=Intestine
+item.manualorgans.eyes.name=Eyes
+item.manualorgans.pancreas.name=Pancreas
+item.manualorgans.bladder.name=Bladder
+manualorgans.new_organ=NEW ORGAN
+manualorgans.activated=%s ACTIVATED
+manualorgans.instruction=Right-click to open the control minigame.
